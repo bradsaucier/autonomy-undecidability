@@ -1,5 +1,4 @@
 [![quality-gate](https://img.shields.io/github/actions/workflow/status/bradsaucier/autonomy-undecidability/quality_gate.yml?style=flat-square)](https://github.com/bradsaucier/autonomy-undecidability/actions/workflows/quality_gate.yml)
-[![license](https://img.shields.io/github/license/bradsaucier/autonomy-undecidability?style=flat-square)](LICENSE)
 
 # Computational Autonomy and Undecidability
 

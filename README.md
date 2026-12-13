@@ -6,6 +6,8 @@
 The [planner comparison](#planner-comparison) shows why the default controller
 can stay safe for 60 actions without getting any closer to the goal.
 
+The [CS 499 case study](https://bradsaucier.com/cs499-show-your-work/artifacts/algorithms/) includes the nine-move replay, the queue-entry comparison on a separate open grid, and the corrected proof note. The route result applies to a known, static grid with equal move costs.
+
 ## Mission dashboard
 
 | Item               | Status                                                                                                                |

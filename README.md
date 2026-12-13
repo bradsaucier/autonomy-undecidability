@@ -3,6 +3,8 @@
 > [!IMPORTANT]
 > BLUF: This repo demonstrates the reduction pattern in runnable form under explicit bounds. It does not solve the Halting Problem, and it is not a safety certification tool for real autonomous systems.
 
+[![quality-gate](https://github.com/bradsaucier/autonomy-undecidability/actions/workflows/quality_gate.yml/badge.svg)](https://github.com/bradsaucier/autonomy-undecidability/actions/workflows/quality_gate.yml)
+
 The [planner comparison](#planner-comparison) shows why the default controller
 can stay safe for 60 actions without getting any closer to the goal.
 
